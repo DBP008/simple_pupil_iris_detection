@@ -1,5 +1,7 @@
 # 👁️ Simple Pupil and Iris Detection
 
+**🌐 Try it live on GitHub Pages: [HERE](https://dbp008.github.io/simple_pupil_iris_detection/)**
+
 A powerful and interactive Marimo notebook designed for pupil and iris detection. This tool provides both an interactive web application for parameter tuning and a batch script mode for processing bulk datasets.
 
 ## 📦 Requirements
