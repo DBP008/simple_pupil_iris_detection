@@ -1,4 +1,4 @@
-# 👁️ Simple Pupil and Iris Tracking
+# 👁️ Simple Pupil and Iris Detection
 
 A powerful and interactive Marimo notebook designed for pupil and iris detection. This tool provides both an interactive web application for parameter tuning and a batch script mode for processing bulk datasets.
 

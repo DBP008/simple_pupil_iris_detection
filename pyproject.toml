@@ -1,5 +1,5 @@
 [project]
-name = "simple-iris-pupil-tracking"
+name = "simple_pupil_iris_detection"
 version = "0.1.0"
 description = "A powerful and interactive Marimo notebook designed for pupil and iris detection."
 readme = "README.md"
